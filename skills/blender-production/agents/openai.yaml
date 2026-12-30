@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 建模总控"
+  short_description: "按用途选择建模工序、专业技能与质量检查，支持跨聊天接续和交付"
+  default_prompt: "请使用 $blender-production 根据我的参考与交付目的选择合适的建模流程，并检查结果。"
